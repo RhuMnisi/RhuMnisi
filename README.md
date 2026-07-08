@@ -16,8 +16,9 @@ I build mobile apps for a living. Since August 2025 I've been at **Veza Tech Glo
 
 | Project | What it shows |
 |---------|---------------|
+| [PluggedIn](https://github.com/RhuMnisi/PluggedIn) | An app connecting South Africans to entry-level opportunities — graduate programmes, internships, learnerships. Browse & filter MVP working; building in the open |
 | [skycast](https://github.com/RhuMnisi/skycast) | Flutter weather app — layered MVVM architecture, sealed UI states, unit tests, honest error handling |
-| [PluggedIn](https://github.com/RhuMnisi/PluggedIn) | (In design) An app connecting South Africans to entry-level opportunities — graduate programs, internships, learnerships |
+| [mzansi-holidays](https://github.com/RhuMnisi/mzansi-holidays) | Kotlin + Jetpack Compose — same architecture principles in idiomatic Kotlin: StateFlow, sealed UI states, injectable Clock for testability |
 
 ## Reach me
 
